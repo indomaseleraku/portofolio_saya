@@ -1,0 +1,25 @@
+/* ============================================================
+   DEEP-SPACE CINEMATIC KEN BURNS ANIMATION
+   A slow, linear, continuous zoom-and-drift effect matching 
+   astrophotography camera movement.
+   ============================================================ */
+
+@keyframes spaceKenBurns {
+  0% {
+    transform: scale(1) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.15) translate3d(-1.5%, -1%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0%, 0%, 0);
+  }
+}
+
+.space-bg-image {
+  will-change: transform;
+  animation: spaceKenBurns 75s linear infinite;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
